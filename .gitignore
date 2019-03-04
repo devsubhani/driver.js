@@ -2,7 +2,7 @@ node_modules
 npm-debug.log
 .DS_Store
 .idea
-.vscode
 package-lock.json
 yarn-error.log
 dist/demo
+config.bat
